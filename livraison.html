@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Livraison et paiement – Golden Glow | Partout au Cameroun, Mobile Money</title>
+  <meta name="description" content="Livraison Golden Glow partout au Cameroun, paiement Orange Money, MTN MoMo ou espèces, retrait en boutique à Bonamoussadi, Douala.">
+  <meta name="theme-color" content="#3B2314">
+  <link rel="canonical" href="https://www.golden-glow.cm/livraison.html">
+  <meta property="og:image" content="https://www.golden-glow.cm/assets/img/og-golden-glow.jpg">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Nunito:wght@400;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="delivery">
+<main id="main">
+  <header class="page-head">
+    <div class="wrap">
+      <p class="eyebrow">Livraison &amp; paiement</p>
+      <h1>On vous livre partout au Cameroun 🚚</h1>
+      <p>De Douala à Garoua, votre glow voyage jusqu'à vous.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="wrap prose">
+      <h2>Frais et délais par ville</h2>
+      <!-- Frais et délais : à compléter dans js/data.js (SITE.delivery) -->
+      <table>
+        <thead><tr><th scope="col">Ville</th><th scope="col">Frais</th><th scope="col">Délai</th></tr></thead>
+        <tbody id="delivery-rows"></tbody>
+      </table>
+      <p class="small muted" style="margin-top:10px">Les frais exacts vous sont confirmés sur WhatsApp au moment de la commande.</p>
+    </div>
+  </section>
+
+  <section class="section section--beige">
+    <div class="wrap">
+      <h2 class="h-center">Moyens de paiement</h2>
+      <div class="pay">
+        <div class="om">Orange Money</div>
+        <div class="momo">MTN MoMo</div>
+        <div class="cash">Espèces</div>
+        <div class="shop">Paiement en boutique</div>
+      </div>
+      <p class="center small muted" style="margin-top:12px">Le numéro de paiement Mobile Money vous est envoyé sur WhatsApp. Ne payez qu'au numéro officiel <span data-site="phoneDisplay">+237 697 82 07 75</span>.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap two">
+      <div class="panel">
+        <h2>📍 Retrait en boutique</h2>
+        <p>Vous êtes à Douala ? Passez récupérer votre commande à Bonamoussadi :</p>
+        <p><strong data-site="address">Rue IPPB, Bonamoussadi, Douala</strong></p>
+        <p data-site="hours">Du lundi au samedi, de 9 h à 20 h</p>
+        <a class="btn btn--ghost btn--sm" href="contact.html">Voir le plan</a>
+      </div>
+      <div class="panel">
+        <h2>Comment ça se passe ?</h2>
+        <ol class="steps">
+          <li>Vous envoyez votre commande sur WhatsApp.</li>
+          <li>On confirme prix, frais et délai.</li>
+          <li>Vous payez (Mobile Money ou espèces).</li>
+          <li>On expédie, vous brillez ✨</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="section center">
+    <a class="btn btn--wa" data-wa="Bonjour Golden Glow ✨ Quels sont les frais de livraison pour ma ville ? Ma ville : …" href="https://wa.me/237697820775">Demander les frais pour ma ville</a>
+  </section>
+</main>
+<script src="js/data.js" defer></script>
+<script src="js/app.js" defer></script>
+</body>
+</html>

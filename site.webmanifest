@@ -1,0 +1,9 @@
+{
+  "name": "Golden Glow",
+  "short_name": "Golden Glow",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#FBF6EC",
+  "theme_color": "#3B2314",
+  "icons": [{ "src": "assets/img/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
