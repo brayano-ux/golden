@@ -48,7 +48,7 @@ GG.SITE = {
   /* Offres du moment (page Kits & routines + accueil) */
   offers: [
     { title: "Kit Glow Up", text: "10 000 FCFA au lieu de 15 000 FCFA : 5 000 FCFA d'économie.", productId: "kit-glow-up" },
-    { title: "Livraison partout au Cameroun", text: "Commandez sur WhatsApp, on s'occupe du reste 💛" }
+    { title: "Livraison partout au Cameroun", text: "Commandez sur WhatsApp, on s'occupe du reste." }
   ],
 
   /* Témoignages — À REMPLIR avec l'accord écrit des clientes.
@@ -60,7 +60,7 @@ GG.SITE = {
   /* Questions fréquentes */
   faq: [
     { q: "Les produits conviennent-ils aux hommes ?",
-      a: "Oui 💛 Golden Glow est une marque unisexe : les soins sont pensés pour toutes les carnations, pour les femmes comme pour les hommes." },
+      a: "Oui, Golden Glow est une marque unisexe : les soins sont pensés pour toutes les carnations, pour les femmes comme pour les hommes." },
     { q: "Quels résultats puis-je attendre ?",
       a: "Nos soins visent à révéler l'éclat naturel de votre peau, à la rendre plus douce et plus lumineuse. Les résultats varient d'une personne à l'autre selon le type de peau et la régularité d'utilisation. [À CONFIRMER avec la gérante]" },
     { q: "En combien de temps voit-on la différence ?",
@@ -116,7 +116,7 @@ GG.PRODUCTS = [
     art: "bottle",
     featured: true,
     short: "Le gel douche qui lave tout en douceur et réveille l'éclat de votre peau.",
-    description: "Une douche qui prend soin de vous : ce gel douche aux actifs naturels nettoie en douceur et laisse la peau fraîche, douce et lumineuse. Pensé pour toutes les carnations, pour elle comme pour lui ✨",
+    description: "Une douche qui prend soin de vous : ce gel douche aux actifs naturels nettoie en douceur et laisse la peau fraîche, douce et lumineuse. Pensé pour toutes les carnations, pour elle comme pour lui",
     benefits: [
       "Nettoie sans agresser",
       "Aide à révéler l'éclat naturel et à unifier l'aspect du teint",
@@ -139,7 +139,7 @@ GG.PRODUCTS = [
     art: "trio",
     featured: true,
     short: "Le trio corps : gel douche, gommage et beurre corporel fondant.",
-    description: "Golden Veil, c'est le rituel corps complet : le gel douche nettoie, le gommage affine le grain de peau, le beurre corporel fondant enveloppe d'un voile doré de douceur. Votre peau n'a jamais été aussi belle à toucher 💛",
+    description: "Golden Veil, c'est le rituel corps complet : le gel douche nettoie, le gommage affine le grain de peau, le beurre corporel fondant enveloppe d'un voile doré de douceur. Votre peau n'a jamais été aussi belle à toucher",
     benefits: [
       "3 gestes en 1 : nettoyer, exfolier, nourrir",
       "Peau douce, souple et lumineuse",
@@ -162,7 +162,7 @@ GG.PRODUCTS = [
     art: "jar",
     featured: true,
     short: "La crème visage qui illumine le teint, signature Golden Glow.",
-    description: "Notre crème visage 24K Teint d'or hydrate, adoucit et donne au visage un éclat chaleureux, comme une lumière dorée. À adopter matin et/ou soir dans votre routine ✨",
+    description: "Notre crème visage 24K Teint d'or hydrate, adoucit et donne au visage un éclat chaleureux, comme une lumière dorée. À adopter matin et/ou soir dans votre routine",
     benefits: [
       "Hydrate et adoucit la peau du visage",
       "Apporte un teint lumineux et d'apparence plus uniforme",
@@ -186,7 +186,7 @@ GG.PRODUCTS = [
     art: "kit",
     featured: true,
     short: "Le kit pour démarrer : 10 000 FCFA au lieu de 15 000 FCFA.",
-    description: "Le Kit Glow Up réunit nos essentiels à prix doux pour lancer votre routine et révéler votre éclat. Une offre pensée pour découvrir Golden Glow en beauté 💛",
+    description: "Le Kit Glow Up réunit nos essentiels à prix doux pour lancer votre routine et révéler votre éclat. Une offre pensée pour découvrir Golden Glow en beauté",
     benefits: [
       "5 000 FCFA d'économie sur le prix habituel",
       "L'idéal pour découvrir la marque",
@@ -210,7 +210,7 @@ GG.PRODUCTS = [
     art: "kit",
     featured: false,
     short: "Notre rituel complet, du visage au corps.",
-    description: "Le Golden Glow Ritual, c'est la routine signature de la marque : plusieurs soins réunis pour prendre un vrai moment pour soi et révéler l'éclat naturel de votre peau. Composition et prix bientôt disponibles ✨",
+    description: "Le Golden Glow Ritual, c'est la routine signature de la marque : plusieurs soins réunis pour prendre un vrai moment pour soi et révéler l'éclat naturel de votre peau. Composition et prix bientôt disponibles",
     benefits: [
       "Une routine complète visage + corps",
       "Pensée pour toutes les carnations",
@@ -233,7 +233,7 @@ GG.PRODUCTS = [
     art: "butter",
     featured: false,
     short: "Un beurre corporel onctueux qui nourrit et fait briller la peau.",
-    description: "Un beurre corporel riche et fondant, qui nourrit la peau en profondeur et lui donne un joli fini lumineux. À appliquer après la douche, peau encore légèrement humide 💛",
+    description: "Un beurre corporel riche et fondant, qui nourrit la peau en profondeur et lui donne un joli fini lumineux. À appliquer après la douche, peau encore légèrement humide",
     benefits: [
       "Nourrit et adoucit la peau",
       "Fini lumineux et confortable",
@@ -256,7 +256,7 @@ GG.PRODUCTS = [
     art: "serum",
     featured: false,
     short: "Le soin qui réveille l'éclat de votre peau.",
-    description: "Rév'éclat Golden : un soin pensé pour réveiller votre éclat et donner un coup de lumière à votre teint. Description détaillée bientôt disponible ✨",
+    description: "Rév'éclat Golden : un soin pensé pour réveiller votre éclat et donner un coup de lumière à votre teint. Description détaillée bientôt disponible",
     benefits: [
       "Donne un coup d'éclat à la peau",
       "S'intègre facilement à votre routine",

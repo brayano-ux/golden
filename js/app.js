@@ -55,7 +55,43 @@
   function $all(sel, ctx) { return Array.prototype.slice.call((ctx || document).querySelectorAll(sel)); }
 
   var WA_ICON = '<svg viewBox="0 0 32 32" aria-hidden="true" class="ico"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.3 1.4 3.5c.2.2 2.4 3.6 5.8 5.1 2.1.9 3 1 4 .8.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>';
-  var BAG_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M5 8h14l-1.2 12.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8L5 8zm3 0V7a4 4 0 0 1 8 0v1"/></svg>';
+  /* ---------------------------- ICÔNES SVG --------------------------------
+     Jeu d'icônes dessiné pour le site (trait fin, couleur du texte).
+     Dans le HTML : <span data-icon="truck"></span>  → remplacé par l'icône.
+     Dans le JS   : icon("truck")                                          */
+  var ICONS = {
+    truck: '<path d="M2 6.5h12v9.5H2zM14 9.5h4.2L22 13v3h-8"/><circle cx="6.5" cy="17.5" r="1.9" fill="currentColor"/><circle cx="17.5" cy="17.5" r="1.9" fill="currentColor"/>',
+    phone: '<rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M11 18h2"/>',
+    pin: '<path d="M12 21.5s-7-6.2-7-11.5a7 7 0 0 1 14 0c0 5.3-7 11.5-7 11.5z"/><circle cx="12" cy="10" r="2.5"/>',
+    leaf: '<path d="M5 19C5 10 10 4.5 20 4c-.5 10-6 15-15 15z"/><path d="M5 19l8-8"/>',
+    bean: '<ellipse cx="12" cy="12" rx="6" ry="8.8" transform="rotate(35 12 12)"/><path d="M8.3 17.6c2.6-1.6 3.6-4.3 3-6.8-.6-2.4.4-4.4 3.9-5"/>',
+    sparkle: '<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/>',
+    heart: '<path d="M12 20.5s-8-4.8-8-10.6A4.4 4.4 0 0 1 12 7.4a4.4 4.4 0 0 1 8 2.5c0 5.8-8 10.6-8 10.6z"/>',
+    users: '<circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.6 2.7-6 6-6s6 2.4 6 6"/><circle cx="17" cy="9" r="2.6"/><path d="M16 14.2c2.9 0 5 2.1 5 5.3"/>',
+    sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/>',
+    gift: '<rect x="3.5" y="9" width="17" height="11.5" rx="1"/><path d="M2.5 9h19M12 9v11.5M12 9C10 5 6.5 5 7 7.2 7.4 9 12 9 12 9zm0 0c2-4 5.5-4 5-1.8C16.6 9 12 9 12 9z"/>',
+    cash: '<rect x="2.5" y="6" width="19" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M6 9.5v5M18 9.5v5"/>',
+    store: '<path d="M4 10v10.5h16V10M2.5 10l2-6h15l2 6zM9.5 20.5v-5h5v5"/>',
+    clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/>',
+    chat: '<path d="M4 5.5h16v10H9l-5 4z"/>',
+    check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+    play: '<path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/>',
+    instagram: '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor"/>',
+    tiktok: '<path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5M14 3c.4 2.8 2.2 4.6 5 5"/>',
+    "flag-cm": '<g stroke="none"><rect x="2" y="5" width="6.7" height="14" rx="1" fill="#007A5E"/><rect x="8.7" y="5" width="6.6" height="14" fill="#CE1126"/><rect x="15.3" y="5" width="6.7" height="14" rx="1" fill="#FCD116"/><path d="M12 9.4l.65 1.95h2.05l-1.65 1.2.63 1.95L12 13.3l-1.68 1.2.63-1.95-1.65-1.2h2.05z" fill="#FCD116"/></g>'
+  };
+  function icon(name, cls) {
+    return '<svg class="i' + (cls ? " " + cls : "") + '" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">' + (ICONS[name] || "") + "</svg>";
+  }
+  /** Remplace chaque <span data-icon="…"> par son icône SVG */
+  function renderIcons(ctx) {
+    $all("[data-icon]", ctx).forEach(function (el) {
+      var n = el.getAttribute("data-icon");
+      el.outerHTML = n === "whatsapp" ? WA_ICON.replace('class="ico"', 'class="ico ' + el.className + '"') : icon(n, el.className);
+    });
+  }
+
+  var BAG_ICON ='<svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M5 8h14l-1.2 12.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8L5 8zm3 0V7a4 4 0 0 1 8 0v1"/></svg>';
 
   /* ------------------- 2. VISUELS DE REMPLACEMENT (SVG) -------------------
      Dessins légers (< 2 Ko) affichés tant que la vraie photo n'est pas fournie.
@@ -127,7 +163,7 @@
     var header = document.createElement("div");
     header.innerHTML =
       '<a class="skip" href="#main">Aller au contenu</a>' +
-      '<div class="topbar">🚚 Livraison partout au Cameroun · Paiement Mobile Money 💛</div>' +
+      '<div class="topbar">' + icon("truck") + ' Livraison partout au Cameroun<span class="hide-sm"> · ' + icon("phone") + ' Paiement Mobile Money</span></div>' +
       '<header class="header"><div class="wrap header__in">' +
       '<button class="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>' +
       /* LOGO texte provisoire — à remplacer par le fichier logo officiel (assets/img/logo.svg) */
@@ -143,12 +179,12 @@
     footer.className = "footer";
     footer.innerHTML =
       '<div class="wrap footer__grid">' +
-      '<div><p class="logo logo--light">Golden Glow</p><p>Soins de la peau Made in Cameroon 🇨🇲<br>Révélez l\'éclat naturel de votre peau ✨</p></div>' +
+      '<div><p class="logo logo--light">Golden Glow</p><p>Soins de la peau ' + icon("flag-cm") + ' Made in Cameroon<br>Révélez l\'éclat naturel de votre peau</p></div>' +
       '<div><h2>Le site</h2><ul>' + NAV.map(function (n) { return '<li><a href="' + n[0] + '">' + n[1] + "</a></li>"; }).join("") + "</ul></div>" +
       '<div><h2>Nous trouver</h2><p>' + SITE.address + "</p><p>" + SITE.hours + '</p><p><a href="' + waLink() + '">WhatsApp ' + SITE.phoneDisplay + "</a></p></div>" +
       '<div><h2>Suivez les Goldies</h2><p class="socials">' +
-      '<a href="' + SITE.instagramUrl + '" rel="noopener" target="_blank">Instagram @' + SITE.instagram + "</a>" +
-      '<a href="' + SITE.tiktokUrl + '" rel="noopener" target="_blank">TikTok</a></p><p>#LaParoleAuxGoldies</p></div>' +
+      '<a href="' + SITE.instagramUrl + '" rel="noopener" target="_blank">' + icon("instagram") + ' Instagram @' + SITE.instagram + "</a>" +
+      '<a href="' + SITE.tiktokUrl + '" rel="noopener" target="_blank">' + icon("tiktok") + ' TikTok</a></p><p>#LaParoleAuxGoldies</p></div>' +
       "</div>" +
       '<div class="wrap footer__bottom"><p>© ' + new Date().getFullYear() + " Golden Glow · Douala, Cameroun · " + SITE.priceNote + "</p></div>";
     document.body.appendChild(footer);
@@ -201,7 +237,7 @@
     var it = cart.filter(function (x) { return x.id === id && x.v === v; })[0];
     if (it) it.q++; else cart.push({ id: id, v: v, q: 1 });
     save();
-    toast("Ajouté au panier ✨");
+    toast("Ajouté au panier");
   }
 
   function cartMessage() {
@@ -250,7 +286,7 @@
       save();
     });
     $(".cart-send").addEventListener("click", function (e) {
-      if (!cart.length) { e.preventDefault(); toast("Votre panier est vide 💛"); return; }
+      if (!cart.length) { e.preventDefault(); toast("Votre panier est vide"); return; }
       this.href = waLink(cartMessage());
     });
     GG.openCart = open;
@@ -260,7 +296,7 @@
     var body = $(".drawer__body"); if (!body) return;
     var count = 0, total = 0;
     if (!cart.length) {
-      body.innerHTML = '<p class="empty">Votre panier est vide.<br><a href="boutique.html">Découvrir la boutique ✨</a></p>';
+      body.innerHTML = '<p class="empty">Votre panier est vide.<br><a href="boutique.html">Découvrir la boutique</a></p>';
     } else {
       body.innerHTML = cart.map(function (it, i) {
         var p = byId(it.id), price = priceOf(p, it.v);
@@ -334,7 +370,7 @@
     if (!el) return;
     el.innerHTML = SITE.offers.map(function (o) {
       return '<div class="offer"><h3>' + o.title + "</h3><p>" + o.text + "</p>" +
-        (o.productId ? '<a class="btn btn--gold btn--sm" href="produit.html?id=' + o.productId + '">J\'en profite ✨</a>' : "") + "</div>";
+        (o.productId ? '<a class="btn btn--gold btn--sm" href="produit.html?id=' + o.productId + '">J\'en profite</a>' : "") + "</div>";
     }).join("");
   }
 
@@ -395,7 +431,7 @@
       variantSel +
       '<div class="pdp__cta"><a class="btn btn--wa btn--block" id="pdp-wa" href="' + waLink(productMessage(p, 0)) + '" target="_blank" rel="noopener">' + WA_ICON + " Commander sur WhatsApp</a>" +
       '<button class="btn btn--ghost btn--block" data-add="' + p.id + '" data-use-variant>Ajouter au panier</button></div>' +
-      '<ul class="reassure"><li>🚚 Livraison partout au Cameroun</li><li>📱 Orange Money · MTN MoMo · espèces</li><li>📍 Retrait possible à Bonamoussadi</li></ul>' +
+      '<ul class="reassure"><li>' + icon("truck") + ' Livraison partout au Cameroun</li><li>' + icon("phone") + ' Orange Money · MTN MoMo · espèces</li><li>' + icon("pin") + ' Retrait possible à Bonamoussadi</li></ul>' +
       "</div></div>" +
       '<div class="wrap pdp__details">' +
       block("Bienfaits", "<ul class=\"check\">" + p.benefits.map(function (b) { return "<li>" + b + "</li>"; }).join("") + "</ul>") +
@@ -406,7 +442,7 @@
       block("Types de peau", "<p>" + p.skin + "</p>") +
       block("Précautions", "<p>" + p.cautions + "</p>") +
       "</div>" +
-      (pairs.length ? '<section class="wrap section"><h2 class="h-center">À associer pour une routine complète ✨</h2><div class="grid">' + pairs.map(card).join("") + "</div></section>" : "");
+      (pairs.length ? '<section class="wrap section"><h2 class="h-center">À associer pour une routine complète</h2><div class="grid">' + pairs.map(card).join("") + "</div></section>" : "");
 
     /* Le lien WhatsApp suit le format choisi */
     var sel = $("#variant");
@@ -430,13 +466,13 @@
       return '<figure class="quote"><blockquote>« ' + x.text + ' »</blockquote><figcaption>' + x.name + (x.city ? ", " + x.city : "") + "</figcaption></figure>";
     }).join("") : [1, 2, 3].map(function () {
       /* Emplacement témoignage — à remplir avec l'accord écrit de la cliente (js/data.js > testimonials) */
-      return '<figure class="quote quote--empty"><blockquote>Votre témoignage ici ✨</blockquote><figcaption>Une Goldie · #LaParoleAuxGoldies</figcaption></figure>';
+      return '<figure class="quote quote--empty"><blockquote>Votre témoignage ici</blockquote><figcaption>Une Goldie · #LaParoleAuxGoldies</figcaption></figure>';
     }).join("");
     vid.innerHTML = videos.length ? videos.map(function (x) {
       return '<div class="video"><iframe src="' + x.video + '" title="Témoignage de ' + x.name + '" loading="lazy" allowfullscreen></iframe></div>';
     }).join("") : [1, 2, 3].map(function () {
       /* Emplacement vidéo cliente (format vertical) — à remplir avec l'accord de la cliente */
-      return '<div class="video video--empty"><span>▶</span><p>Vidéo Goldie<br>à venir</p></div>';
+      return '<div class="video video--empty">' + icon("play") + '<p>Vidéo Goldie<br>à venir</p></div>';
     }).join("");
   }
 
@@ -475,4 +511,5 @@
   renderCart();
   ({ home: initHome, shop: initShop, product: initProduct, kits: initKits, goldies: initGoldies, delivery: initDelivery, contact: initContact }[page] || function () {})();
   fillSiteFields();
+  renderIcons();
 })();

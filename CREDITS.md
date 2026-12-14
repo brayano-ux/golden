@@ -13,6 +13,7 @@ tous les visuels actuels ont été **dessinés spécialement pour le site** :
 | Visuel | Fichier / emplacement | Auteur | Licence |
 |---|---|---|---|
 | Flacons, pots, kit et feuilles de palmier (SVG) | générés par `js/app.js` (fonction `art()`) | créés pour Golden Glow | propriété de Golden Glow, sans droits tiers |
+| Icônes (livraison, téléphone, feuille, grain de café, cœur, drapeau du Cameroun…) | `js/app.js` (objet `ICONS`) | dessinées pour Golden Glow | propriété de Golden Glow, sans droits tiers |
 | Icône du site | `assets/img/favicon.svg` | créé pour Golden Glow | idem |
 | Image de partage réseaux sociaux | `assets/img/og-golden-glow.jpg` (capture de l'accueil du site) | créé pour Golden Glow | idem |
 | Polices Great Vibes, Playfair Display, Nunito | Google Fonts | leurs auteurs respectifs | SIL Open Font License 1.1, usage commercial permis |
@@ -37,6 +38,10 @@ Recherches conseillées :
 - https://www.pexels.com/search/coffee%20beans/
 - https://pixabay.com/images/search/palm%20leaf/
 - https://unsplash.com/s/photos/amber-cosmetic-bottle
+
+N'utilisez pas les photos des sites marchands (boutiques en ligne, sites de marques ou de
+revendeurs, par exemple les fiches produits d'autres marques d'huiles ou de cosmétiques) :
+elles appartiennent à ces entreprises et montreraient d'autres produits que ceux de Golden Glow.
 
 Évitez les photos qui montrent une marque ou un logo visible, ainsi que les photos avec des
 personnes reconnaissables présentées comme « clientes » : ce ne sont pas des témoignages.
